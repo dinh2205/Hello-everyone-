@@ -1,0 +1,92 @@
+body {
+    font-family: Arial;
+    background: #030340;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    width: 400px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+h1 {
+    text-align: center;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+    background: #3498db;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2980b9;
+}
+
+#KQ {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#nextBtn {
+    background: #2ecc71;
+    width:40%;
+    margin-left: 60%;
+}
+#nextBtn:hover {
+    background: #27ae60;
+}
+/*
+const answers = document.querySelectorAll(".answer");
+
+const KQ = document.getElementById("KQ");
+
+ 
+    function checkAnswer(button){
+           for(let i = 0; i < answers.length; i++){
+
+        answers[i].disabled = true;
+    }
+
+    
+        if(button.textContent === "Ngôn ngữ đánh dấu"){
+
+            button.style.background = "#20cd20";
+            KQ.textContent = "Chính xác!";
+
+            KQ.style.color = "green";
+        }
+        else{
+            button.style.background = "red";
+
+            KQ.textContent = "Sai rồi!";
+
+            KQ.style.color = "red";
+        }
+
+    };
+
+
+    for(let i = 0; i < answers.length; i++){
+        answers[i].addEventListener("click", function(){
+            checkAnswer(answers[i]);
+        });
+
+    }
+
+
+*/
